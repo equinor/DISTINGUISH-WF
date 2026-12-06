@@ -13,9 +13,9 @@ def windows(data):
     print("Dataset shape:", data.shape)
 
     cmap = ListedColormap([
-        "dimgray",      # 0 = shale
+        "gray",      # 0 = shale
         "gold",         # 1 = sand
-        "deepskyblue"   # 2 = sandy shale
+        "orange"   # 2 = sandy shale
     ])
 
     current_idx = 0
@@ -198,7 +198,7 @@ def windows(data):
     handles = [
         plt.Rectangle(
             (0,0),1,1,
-            color="dimgray"
+            color="gray"
         ),
         plt.Rectangle(
             (0,0),1,1,
@@ -206,19 +206,19 @@ def windows(data):
         ),
         plt.Rectangle(
             (0,0),1,1,
-            color="deepskyblue"
+            color="orange"
         )
     ]
 
-    ax.legend(
-        handles,
-        [
-            "Shale",
-            "Sand",
-            "Sandy Shale"
-        ],
-        loc="upper right"
-    )
+    #ax.legend(
+    #    handles,
+    #    [
+    #        "Shale",
+    #        "Sand",
+    #        "Sandy Shale"
+    #    ],
+    #    loc="upper right"
+    #)
 
     refresh(0)
 

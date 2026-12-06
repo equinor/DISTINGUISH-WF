@@ -1,0 +1,3 @@
+Last Loss_D: -1.543981
+Last Loss_G: 0.801976
+Generator Iterations: 964

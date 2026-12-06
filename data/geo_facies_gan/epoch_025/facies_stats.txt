@@ -1,0 +1,3 @@
+Facies 0: 81.75%
+Facies 1: 16.92%
+Facies 2: 1.34%
